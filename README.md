@@ -3,7 +3,7 @@
 **Customer Segmentation Analysis: Online Retail** - a clustering project built for MIS 451 - Machine Learning for Business.
 
 ![Python](https://img.shields.io/badge/Python-3-blue?logo=python&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-notebook-orange?logo=googlecolab&logoColor=white)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/DuongvuBBS20/MIS451_GroupD2NB_Clustering/blob/main/Coding%20File/MIS451_GroupD2NB_Clustering.ipynb)
 ![Orange](https://img.shields.io/badge/Orange-Data%20Mining-yellow)
 ![Julius AI](https://img.shields.io/badge/Julius%20AI-tool-lightgrey)
 ![Status](https://img.shields.io/badge/status-completed-brightgreen)
@@ -127,7 +127,7 @@
 ---
 
 ## How to Run
-1. Open `Coding File/MIS451_GroupD2NB_Clustering.ipynb` in **Google Colab**
+1. Open `Coding File/MIS451_GroupD2NB_Clustering.ipynb` in **Google Colab** ([open directly](https://colab.research.google.com/github/DuongvuBBS20/MIS451_GroupD2NB_Clustering/blob/main/Coding%20File/MIS451_GroupD2NB_Clustering.ipynb))
 2. Select **Runtime → Run all**
 3. The notebook reads the dataset and the tool results directly from this repo, so no upload is needed
 
